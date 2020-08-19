@@ -1,5 +1,4 @@
 Welcome to the WolframWorkbenchInstall wiki!
 
 ## Screenshot of installation on macOS
-
-![m](https://i.imgur.com/W7cShNj.png)
+[Autoamtic WWB installation on macOS](https://i.imgur.com/8xsQJoX.png)
