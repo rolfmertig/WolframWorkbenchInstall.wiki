@@ -2,4 +2,4 @@ Welcome to the WolframWorkbenchInstall wiki!
 
 ## Screenshot of installation on macOS
 
-![image](https://imgur.com/a/wHfKYJL)
+[macOS installation](https://i.imgur.com/W7cShNj.png)
